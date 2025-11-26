@@ -140,21 +140,7 @@ Identified the most widely served cuisines across cities.
 | Data | CSV datasets |
 | Development | Jupyter Notebook |
 
----
 
-## 📊 **Key Insights (Summary)**
 
-- Cities like **(fill in from your results)** host the highest number of restaurants  
-- Certain franchise brands dominate multiple countries  
-- Restaurants offering **delivery** tend to receive **higher votes**  
-- Restaurants serving **multiple cuisines** attract broader audiences  
-- Cost has a **moderate impact** on ratings  
-- Online delivery percentage is a major customer preference metric  
-- Cuisine variety, cost, and delivery options are all **strong indicators** of star restaurants  
 
-(You can update these with your actual results.)
-
----
-
-## 📌 **Project Structure**
 
